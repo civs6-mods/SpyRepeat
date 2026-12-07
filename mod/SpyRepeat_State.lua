@@ -47,6 +47,16 @@ end
 
 GameEvents.SpyRepeat_Set.Add(OnSet);
 
+-- Separate presentation preference: never rewrite the v1 mission registry.
+GameEvents.SpyRepeat_Layout.Add(function(playerID, parameters)
+    local player = Players[playerID];
+    local position = parameters and parameters.Position;
+    if player and player:IsHuman() and type(position) == "number" and position == position and
+        position >= 0 and position < 6 and position == math.floor(position) then
+        player:SetProperty("SpyRepeat_UI_v1", position);
+    end
+end);
+
 -- Persist hazardous outcomes in gameplay immediately, including outside the
 -- local player's active turn. Reloading must not discard an escape pause.
 local function OnMissionCompleted(playerID, missionID)

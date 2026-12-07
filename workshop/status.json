@@ -1,5 +1,25 @@
 {
-  "version": "0.2.4",
-  "status": "not-uploaded",
-  "publishedFileId": null
+  "version": "1.0.0",
+  "status": "published-public",
+  "publishedFileId": "3852443670",
+  "verificationStatus": "assignment-checkboxes-removed-seven-offline-suites-and-hd-bes-4k-smoke-passed-singleplayer-only",
+  "verificationDate": "2026-12-07",
+  "workshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670",
+  "publicationDate": "2026-12-07",
+  "workshopLanguages": [
+    "brazilian",
+    "english",
+    "french",
+    "german",
+    "italian",
+    "japanese",
+    "koreana",
+    "polish",
+    "russian",
+    "schinese",
+    "spanish",
+    "tchinese"
+  ],
+  "downloadVerification": "8 files match release manifest 13",
+  "videoStatus": "not-attached-no-youtube-url"
 }

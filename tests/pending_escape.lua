@@ -9,7 +9,7 @@ local unit={op=45,ending=0,GetSpyOperation=function(s)return s.op;end,
     GetName=function()return 'A';end,GetType=function()return 7;end};
 local player={GetUnits=function()return {FindID=function()return unit;end};end};
 local stopped;
-local check,run=assert(load('local pending,blocked,closing,assignments={},{},{},{};local function Player()return TestPlayer;end; local function Pause(id,reason) TestPause(id,reason);end; local function HasPromotion()error("escape must stop before promotion or dispatch");end; local function CurrentOperation(unit)'..current..'\nend\nlocal function AwaitingEscape(unit)'..awaiting..'\nend\nlocal function Process(id,entry)'..process..'\nend\nreturn AwaitingEscape,Process'))();
+local check,run=assert(load('local pending,blocked,closing={},{},{};local function Player()return TestPlayer;end; local function Pause(id,reason) TestPause(id,reason);end; local function HasPromotion()error("escape must stop before promotion or dispatch");end; local function CurrentOperation(unit)'..current..'\nend\nlocal function AwaitingEscape(unit)'..awaiting..'\nend\nlocal function Process(id,entry)'..process..'\nend\nreturn AwaitingEscape,Process'))();
 TestPlayer=player;TestPause=function(id,reason)stopped={id,reason};end;
 assert(check(unit));run(1,{Enabled=true,Name='A',UnitType=7});
 assert(stopped[1]==1 and stopped[2]=='ESCAPE');

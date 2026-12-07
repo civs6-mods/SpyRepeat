@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "scope": "Published Workshop titles and descriptions",
+  "languageCount": 12,
+  "publicationState": "published-public",
+  "publishedFileId": "3852443670",
+  "readbackVerified": true,
+  "contentChanges": [
+    "Series-style GitHub Star invitation and two inline gameplay screenshots",
+    "Compatibility section only states multiplayer and hotseat are not currently supported"
+  ],
+  "inGameLanguages": [
+    "简体中文",
+    "English"
+  ]
+}

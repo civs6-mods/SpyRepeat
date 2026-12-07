@@ -1,0 +1,107 @@
+{
+  "scope": "Steam Workshop titles, summaries and descriptions only",
+  "inGameLanguages": [
+    "简体中文",
+    "English"
+  ],
+  "publicationState": "published-public",
+  "languages": {
+    "zh": {
+      "name": "简体中文",
+      "steamLanguage": "schinese",
+      "title": "间谍任务循环 / Spy Repeat",
+      "summary": "后期间谍多，不必每轮重新安排。开启循环，同一任务自动续派；每名间谍独立开关。",
+      "file": "Steam-schinese.bbcode",
+      "sha256": "1e729d462aad8a8934d1bbc0f5c3c02d8f68fca15f5830845f004a7f34c868bf"
+    },
+    "en": {
+      "name": "English",
+      "steamLanguage": "english",
+      "title": "Spy Repeat — Automatic Spy Missions",
+      "summary": "More spies, fewer repeat orders. Renew the same mission automatically, with independent controls for each spy.",
+      "file": "Steam-english.bbcode",
+      "sha256": "9a1bd0f9d8a13e824eaaf7929bf2fca27b502b5d9d740954ecefa938e10f50e6"
+    },
+    "zh-Hant": {
+      "name": "繁體中文",
+      "steamLanguage": "tchinese",
+      "title": "間諜任務循環 / Spy Repeat",
+      "summary": "後期間諜多，不必每輪重新安排。開啟循環，同一任務自動續派；每名間諜獨立開關。",
+      "file": "Steam-tchinese.bbcode",
+      "sha256": "d374745fd6ec3d54a0cdf18f592d1cf4e591f77f2248ec4021cfb1664481c5ca"
+    },
+    "ja": {
+      "name": "日本語",
+      "steamLanguage": "japanese",
+      "title": "Spy Repeat — スパイ任務を自動で繰り返す",
+      "summary": "スパイが増えても、毎回の再指示は不要。同じ任務を自動で繰り返し、スパイごとにオン・オフを切り替えられます。",
+      "file": "Steam-japanese.bbcode",
+      "sha256": "6611f1a5ddfef201b6f982a688b685eeae0ff7ce14d726f0d29288458fb64645"
+    },
+    "ko": {
+      "name": "한국어",
+      "steamLanguage": "koreana",
+      "title": "Spy Repeat — 스파이 임무 자동 반복",
+      "summary": "스파이가 많아져도 같은 지시를 반복할 필요가 없습니다. 같은 임무를 자동으로 다시 시작하고, 스파이마다 따로 켜고 끌 수 있습니다.",
+      "file": "Steam-koreana.bbcode",
+      "sha256": "c6130941891357e19ce53d137db011123f23cd790f599d88320b978d44491ce7"
+    },
+    "de": {
+      "name": "Deutsch",
+      "steamLanguage": "german",
+      "title": "Spy Repeat — Spionagemissionen automatisch wiederholen",
+      "summary": "Mehr Spione, weniger wiederholte Befehle. Dieselbe Mission automatisch neu starten und die Wiederholung für jeden Spion einzeln steuern.",
+      "file": "Steam-german.bbcode",
+      "sha256": "d92d657d98bcb88e4132410cc891109a33d06a59452b2f37044493466b85d378"
+    },
+    "fr": {
+      "name": "Français",
+      "steamLanguage": "french",
+      "title": "Spy Repeat — Missions d'espionnage automatiques",
+      "summary": "Plus d'espions, moins d'ordres répétitifs. Relancez automatiquement la même mission, avec un réglage indépendant pour chaque espion.",
+      "file": "Steam-french.bbcode",
+      "sha256": "9dbe677797a41381b0dbbb30ce0094e5071342df23330d9c1650c72526a01fe2"
+    },
+    "es": {
+      "name": "Español",
+      "steamLanguage": "spanish",
+      "title": "Spy Repeat — Misiones de espionaje automáticas",
+      "summary": "Más espías, menos órdenes repetidas. Repite la misma misión automáticamente, con un control independiente para cada espía.",
+      "file": "Steam-spanish.bbcode",
+      "sha256": "10645f895efc581c4984da42504c48bfb5365a36f1a0be0d8bb5f4c3f2998ee1"
+    },
+    "pt-BR": {
+      "name": "Português (Brasil)",
+      "steamLanguage": "brazilian",
+      "title": "Spy Repeat — Missões de espionagem automáticas",
+      "summary": "Mais espiões, menos ordens repetidas. Repita a mesma missão automaticamente, com controle independente para cada espião.",
+      "file": "Steam-brazilian.bbcode",
+      "sha256": "12afca24c36af4ec67e39c0d7d276e27af5925435186e500fefb27605f600cf2"
+    },
+    "it": {
+      "name": "Italiano",
+      "steamLanguage": "italian",
+      "title": "Spy Repeat — Missioni di spionaggio automatiche",
+      "summary": "Più spie, meno ordini ripetitivi. Ripeti automaticamente la stessa missione, con controlli indipendenti per ogni spia.",
+      "file": "Steam-italian.bbcode",
+      "sha256": "129323f60b879c970247a3a7f5e521f2e68b6bb0ed7d39989a37be17b1f86370"
+    },
+    "ru": {
+      "name": "Русский",
+      "steamLanguage": "russian",
+      "title": "Spy Repeat — Автоматический повтор заданий шпионов",
+      "summary": "Больше шпионов — меньше повторных приказов. Автоматически повторяйте одно и то же задание и управляйте каждым шпионом отдельно.",
+      "file": "Steam-russian.bbcode",
+      "sha256": "d389819ca4d5d61f41e4a6d450e18a80afce47208334dc7c695d6beb79fa6a58"
+    },
+    "pl": {
+      "name": "Polski",
+      "steamLanguage": "polish",
+      "title": "Spy Repeat — Automatyczne powtarzanie misji szpiegów",
+      "summary": "Więcej szpiegów, mniej powtarzanych rozkazów. Automatycznie ponawiaj tę samą misję i steruj każdym szpiegiem osobno.",
+      "file": "Steam-polish.bbcode",
+      "sha256": "5e60826d3750fb931b74660e4a6315cfd38c2863c1963aaa57bfb2d00ba4d02c"
+    }
+  },
+  "workshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670"
+}

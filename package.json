@@ -1,6 +1,6 @@
 {
   "name": "spyrepeat-tests",
-  "version": "0.2.4",
+  "version": "1.0.0",
   "private": true,
   "description": "Offline Lua regressions for SpyRepeat",
   "license": "MIT",

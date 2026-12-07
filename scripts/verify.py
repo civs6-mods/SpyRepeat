@@ -14,4 +14,5 @@ assert len(tags)==len(set(tags))
 for p in [*src.glob('*.lua'),src/'SpyRepeat.xml']:
  for tag in re.findall(r'LOC_SR_[A-Z_]+',p.read_text(encoding='utf8')):
   assert (tag,'zh_Hans_CN') in tags and (tag,'en_US') in tags,tag
-print('Verified 11 release files, hashes, XML, manifest and localization')
+assert not xml.findall('./InGameActions/ReplaceUIScript'), 'Native UI replacements are not permitted'
+print(f'Verified {len(actual)} release files, hashes, XML, manifest and localization')

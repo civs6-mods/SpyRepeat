@@ -1,40 +1,64 @@
 # Spy Repeat for Civilization VI
 
-[简体中文](README.md) · [Issues](https://github.com/civs6-mods/SpyRepeat/issues)
+[简体中文](README.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670) · [Download v1.0.0](https://github.com/civs6-mods/SpyRepeat/releases/tag/v1.0.0) · [Issues](https://github.com/civs6-mods/SpyRepeat/issues)
 
-Repeat manually assigned spy missions and counterspy duties without selecting the same task every few turns. Each spy has an independent switch. Repeat pauses when promotions, escape, travel or invalid targets need your attention.
+![Spy Repeat](workshop/media/01-banner.png)
 
-**0.2.4 · single-player preview.** The source is public; this mod has not been published to Steam Workshop. Uses Lua/XML and native game UI assets only, with no DLL changes.
+More spies, fewer repeat orders. Renew the same mission automatically, with independent controls for each spy.
 
-![Repeat option in the native mission briefing, Chinese UI](docs/screenshots/briefing-divider-0.2.4.png)
+**Current version: 1.0.0.** Available on Steam Workshop. The GitHub installation package contains the same runtime files.
 
-## Install
+If Spy Repeat saves you time reassigning missions, please consider giving this open-source project a **⭐ Star**. Thank you!
 
-1. Download the repository using **Code → Download ZIP**, or clone it.
-2. Exit the game. Copy the repository's **`mod` folder** into Civilization VI's `Mods` directory and rename the copied folder **`SpyRepeat`**.
-3. Check that the manifest is at `Mods/SpyRepeat/SpyRepeat.modinfo`.
-4. Enable **Spy Repeat** under Additional Content → Mods.
+## Features
 
-On Windows, the usual location is `Documents/My Games/Sid Meier's Civilization VI/Mods`. Start a new single-player game for initial testing. Adding the mod to a save that did not previously use it is unverified. Installation does not require Python or Node.js; these are development tools. Generated ZIP files are not committed to this repository.
+- Repeat the same mission against the same target, even while the overview is closed.
+- Control each spy separately. Turning repeat off leaves the current mission running.
+- Keep counterspies protecting your chosen district.
+- Pause for promotions, escape, travel or invalid targets. Hover over a switch to see its status.
 
-## Use
+Mission chances, rewards and risks remain unchanged. The mod does not choose promotions or escape routes, dismiss result popups, or repeat Gain Sources indefinitely.
 
-- **New offensive assignment:** send the spy to a city first. After arrival, choose a mission, check Repeat in the native briefing, then accept. Cancelling discards the draft.
-- **Counterspy:** check Repeat counterspy before selecting a district. Repeat keeps the same city and district.
-- **Current mission:** select the spy and click the unit action using the native Auto Explore icon. Gold means enabled; white means disabled. Its tooltip explains the next click and current status.
-- **Overview:** use the native espionage overview to inspect, stop or resume each spy's repeat setting.
+## Screenshots
 
-Destination mission cards are previews. The repeat checkbox appears in the actual briefing or counterspy district chooser. Disabling repeat preserves the current mission and stops subsequent automatic assignments.
+**Siphon Funds automatically starts its next round.**
 
-## Behavior and compatibility
+![Automatic offensive mission renewal](workshop/media/02-offensive-repeat.jpg)
 
-The mod remembers your chosen mission and target. It does not choose cities, promotions or escape routes, and does not dismiss mission results. Gain Sources is a preparation action and cannot be repeated indefinitely. Handle a pause and explicitly resume; changing cities requires a new assignment. Settings are saved with the game, with at most one automatic dispatch per spy per turn.
+**Toggle repeat with the selected spy's unit-panel gear.**
 
-The target setup is Gathering Storm with Harmony in Diversity. Partial real-game checks cover one Chinese HD / Better Espionage Screen collection. Other collections, UI scales and languages remain unverified. Multiplayer and hotseat are unsupported. Mods replacing the same espionage UI scripts may conflict; avoid managing a spy with two automation mods at once.
+![Unit-panel repeat gear](workshop/media/03-unit-gear.jpg)
 
-See the [verification report](docs/VERIFICATION.zh-CN.md) and [detailed behavior](docs/BEHAVIOR.zh-CN.md), currently in Chinese. Offline regression results do not establish engine or UI compatibility.
+**Manage each spy independently in the overview.**
 
-## Development
+![Five-spy overview](workshop/media/04-spy-overview.jpg)
+
+[HD / BES overview screenshot](workshop/media/05-hd-switches.jpg) · [Image provenance and versions (Chinese)](workshop/media-guide.zh-CN.md)
+
+## Install and use
+
+Subscribe on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670), wait for the download, then enable **Spy Repeat** under Additional Content → Mods.
+
+1. Select and accept a mission normally.
+2. Enable repeat for that spy in **Espionage → Spies**, or click the selected spy's unit-panel gear.
+
+The gear is gold when enabled and white when off. Its order from left to right is **+ | repeat gear | existing actions**. Mission briefings and counterspy district selection have no added checkboxes. Accepting a mission does not enable repeat automatically.
+
+For manual installation, download **SpyRepeat-1.0.0.zip** from the [Release](https://github.com/civs6-mods/SpyRepeat/releases/tag/v1.0.0). Exit the game and extract its `SpyRepeat` folder into your game `Mods` directory. On Windows this is usually `Documents/My Games/Sid Meier's Civilization VI/Mods`. Confirm the manifest is at `Mods/SpyRepeat/SpyRepeat.modinfo`. Use either the manual copy or the Workshop subscription to avoid duplicate installations.
+
+To install from source, copy the repository's `mod` folder and rename it `SpyRepeat`. Installation does not require Python or Node.js.
+
+## Compatibility
+
+Multiplayer and hotseat are not currently supported.
+
+## Saves and languages
+
+Saves that already used Spy Repeat retain their repeat settings when upgrading. Start a new game when adding the mod for the first time.
+
+In-game text supports Simplified Chinese and English. The Workshop listing is available in 12 languages.
+
+## Development and verification
 
 Requires Python 3.10+ and Node.js 20+. From the repository root:
 
@@ -45,10 +69,14 @@ python scripts/test.py
 python scripts/package.py
 ```
 
-The ZIP is written to `dist/SpyRepeat-0.2.4.zip`. `mod/` contains the installable files; `tests/` contains offline regressions; `docs/` contains rules and gameplay screenshots; `workshop/` contains unpublished listing drafts. GitHub Actions runs verification, tests and packaging. Update the release manifest hashes when intentionally changing runtime files for a new version.
+The package is written to `dist/SpyRepeat-1.0.0.zip`. `release-manifest.json` records SHA-256 hashes for the eight release runtime files; their original bytes and line endings are preserved. GitHub Actions runs verification, offline regressions and packaging.
 
-## Contributing and license
+`mod/` contains installable source, `tests/` contains offline regressions, `docs/` contains behavior and historical test evidence, and `workshop/` contains the published localized copy and images.
 
-Report bugs through [Issues](https://github.com/civs6-mods/SpyRepeat/issues), including game/DLC/HD versions, active mods, reproduction steps and relevant log errors. Translation, tests and Lua/UI improvements are welcome; see [Contributing](CONTRIBUTING.md).
+[Changelog](CHANGELOG.md) · [Behavior and UI integration (Chinese)](docs/BEHAVIOR.zh-CN.md) · [Verification scope (Chinese)](docs/VERIFICATION.zh-CN.md)
+
+## Feedback and contributing
+
+Report problems in Workshop comments or [GitHub Issues](https://github.com/civs6-mods/SpyRepeat/issues), including active mods, reproduction steps and relevant `Lua.log` / `Modding.log` errors. Translations, tests and Lua/UI improvements are welcome; see [Contributing](CONTRIBUTING.md).
 
 Original code is [MIT licensed](LICENSE). Civilization VI assets and screenshots remain the property of their respective rights holders. This is not an official Firaxis, 2K, Aspyr or HD release.

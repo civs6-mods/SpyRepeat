@@ -11,7 +11,7 @@ local player = {
 Players={[0]=player}; ExposedMembers={};
 SpyRepeat={Property="SpyRepeat_Registry_v1"};
 include=function() end;
-GameEvents={SpyRepeat_Set={Add=function() end}};
+GameEvents={SpyRepeat_Set={Add=function() end},SpyRepeat_Layout={Add=function() end}};
 local completed;
 Events={SpyMissionCompleted={Add=function(f) completed=f; end}};
 assert(loadfile("mod/SpyRepeat_State.lua"))();
