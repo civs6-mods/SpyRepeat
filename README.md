@@ -1,5 +1,7 @@
 # Spy Repeat for Civilization VI
 
+[![Current Steam Workshop subscribers and public rating](https://raw.githubusercontent.com/civs6-mods/.github/main/assets/workshop/SpyRepeat.en.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670) [![Latest release](https://img.shields.io/github/v/release/civs6-mods/SpyRepeat?include_prereleases&sort=date&label=Latest%20release&color=2563a1)](https://github.com/civs6-mods/SpyRepeat/releases) [![GitHub downloads](https://img.shields.io/github/downloads-pre/civs6-mods/SpyRepeat/total?label=GitHub%20downloads&color=08765f)](https://github.com/civs6-mods/SpyRepeat/releases)
+
 [简体中文](README.zh-CN.md) · **English** · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670) · [Download v1.0.0](https://github.com/civs6-mods/SpyRepeat/releases/tag/v1.0.0) · [Issues](https://github.com/civs6-mods/SpyRepeat/issues)
 
 ![Spy Repeat](workshop/media/01-banner.png)

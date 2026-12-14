@@ -1,5 +1,7 @@
 # 间谍任务循环 · Spy Repeat
 
+[![Steam 创意工坊当前订阅人数及公开评分](https://raw.githubusercontent.com/civs6-mods/.github/main/assets/workshop/SpyRepeat.zh-CN.svg)](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670) [![最新版本](https://img.shields.io/github/v/release/civs6-mods/SpyRepeat?include_prereleases&sort=date&label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=2563a1)](https://github.com/civs6-mods/SpyRepeat/releases) [![GitHub 下载量](https://img.shields.io/github/downloads-pre/civs6-mods/SpyRepeat/total?label=GitHub%20%E4%B8%8B%E8%BD%BD%E9%87%8F&color=08765f)](https://github.com/civs6-mods/SpyRepeat/releases)
+
 **简体中文** · [English](README.md) · [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3852443670) · [下载 v1.0.0](https://github.com/civs6-mods/SpyRepeat/releases/tag/v1.0.0) · [问题反馈](https://github.com/civs6-mods/SpyRepeat/issues)
 
 ![间谍任务循环](workshop/media/01-banner.png)
